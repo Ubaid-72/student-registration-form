@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Internship Interest Form</title>
+</head>
+<body>
+  <h2>Student Internship Interest Form</h2>
+
+  <form action="/submit" method="POST">
+    <label>Name:</label><br>
+    <input type="text" name="name" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email" required><br><br>
+
+    <label>Preferred Technology:</label><br>
+    <select name="technology">
+      <option>Full Stack Development</option>
+      <option>Frontend Development</option>
+      <option>Backend Development</option>
+    </select><br><br>
+
+    <label>Availability (hours/week):</label><br>
+    <input type="number" name="availability" required><br><br>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <p>Created by Ubaidulla</p>
+</body>
+</html>
